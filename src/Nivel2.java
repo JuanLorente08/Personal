@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 // Codigo mio
 
-public class Nivel2_LaVida {
+public class Nivel2 {
 
     // CONSTANTES ANSI PARA LOS COLORES
     static final String AZUL_CLARO = "\u001B[96m";
